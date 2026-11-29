@@ -5,8 +5,8 @@
    Page stylesheets alias these tokens (overlay --ink ...) so existing rules keep their exact colors.
    Theme switches live on <html>: data-palette="colorblind", data-contrast="high", class "rm" (reduced motion),
    --ds-zoom (text size) and --rank-acc (accent from your playing-like rank). */
-@font-face{font-family:Inter;src:url(../fonts/Inter.ttf) format("truetype");font-weight:100 900}
-@font-face{font-family:JBM;src:url(../fonts/JetBrainsMono.ttf) format("truetype");font-weight:100 800}
+@font-face{font-family:Inter;src:url(../../../assets/fonts/Inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:JBM;src:url(../../../assets/fonts/JetBrainsMono.woff2) format("woff2");font-weight:100 800;font-display:swap}
 :root{
   /* surfaces + text */
   --ds-bg:var(--in-color-carbon);--ds-card:var(--in-color-graphite);--ds-card2:var(--in-color-surface-2);--ds-line:var(--in-color-line);--ds-line2:var(--in-color-line-strong);

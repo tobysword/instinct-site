@@ -13,27 +13,30 @@
 .hm2 .small{font-size:var(--t4);line-height:1.5;color:var(--dim)}
 .hm2 .label{font:600 var(--t4)/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);display:inline-flex;align-items:center;gap:8px}
 .hm2 .pill{font:700 var(--t4)/1 var(--body);padding:3px 7px;border-radius:5px;text-transform:none;letter-spacing:.02em}
-.hm2 .pill.pro{background:var(--in-pro-gold-bg);color:var(--in-pro-gold-text)}.hm2 .pill.free{background:rgba(34,197,94,.12);color:#3DDC84}
+.hm2 .pill.pro{background:var(--in-pro-gold-bg);color:#FFE4A8}.hm2 .pill.free{background:rgba(34,197,94,.16);color:#86EFAC}
 .hm2 .btn{font-size:var(--t3)}.hm2 .btn.sm{font-size:var(--t4)}
 .hm2 section{padding:96px 0}
 .hm2 .tshot{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #2a2a2e;box-shadow:0 30px 80px rgba(0,0,0,.55);background:#0E0E10}
 
 /* hero: the overlay over a match fills the first screen */
-.hm2 .bleed{position:relative;min-height:calc(100vh - 64px);display:flex;align-items:flex-end;overflow:hidden;
-  background:#0B0B0C url(shots/home-scene.png) center/cover no-repeat}
-.hm2 .bleed:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,12,.96) 0%,rgba(11,11,12,.82) 36%,rgba(11,11,12,.1) 70%),linear-gradient(0deg,#0B0B0C 0%,transparent 30%)}
+.hm2 .bleed{position:relative;min-height:calc(100vh - 64px);display:flex;align-items:flex-end;overflow:hidden;background:#0B0B0C}
+.hm2 .bleed-bg{position:absolute;inset:0;z-index:0;display:block;margin:0}
+.hm2 .bleed-bg img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:center center}
+.hm2 .bleed:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,11,12,.96) 0%,rgba(11,11,12,.82) 36%,rgba(11,11,12,.1) 70%),linear-gradient(0deg,#0B0B0C 0%,transparent 30%)}
 .hm2 .bleed .wrap{position:relative;z-index:2;padding-bottom:64px;padding-top:120px;width:100%}.hm2 .bleed .copy{max-width:520px}
 .hm2 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}
+.hm2 .ctas .win-note{flex:1 0 100%;margin:0;color:var(--ink)}
 .hm2 .safe{display:flex;gap:10px;font-size:var(--t4);max-width:540px;margin-top:20px}.hm2 .safe b{color:#3DDC84}
 .hm2 .band{border-top:1px solid #1d1d20;border-bottom:1px solid #1d1d20;background:#111113}
 .hm2 .band .wrap{padding-top:30px;padding-bottom:30px;max-width:900px;text-align:center}.hm2 .band p{margin:0;color:var(--ink)}
 
 /* guided tour: steps scroll on the left, the matching screen stays in view on the right */
 .hm2 .tour{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
-.hm2 .tsteps .s{min-height:80vh;display:flex;flex-direction:column;justify-content:center;opacity:.3;transition:opacity .3s}.hm2 .tsteps .s.on{opacity:1}
+.hm2 .tsteps .s{min-height:80vh;display:flex;flex-direction:column;justify-content:center}
 .hm2 .tsteps h2{margin:12px 0 16px}
 .hm2 .tsteps .mimg{display:none}
 .hm2 .tstage{position:sticky;top:96px;height:calc(100vh - 130px);display:flex;align-items:center}
+.hm2 .tstage picture,.hm2 .extras picture{display:contents}
 .hm2 .tstage .v{width:100%;display:none}.hm2 .tstage .v.on{display:block}
 .hm2 .tstage .v .tshot{max-height:calc(100vh - 150px);width:auto;max-width:100%;margin:0 auto}
 .hm2 .pair{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:start}.hm2 .pair .tshot{max-height:none;width:100%}
@@ -60,8 +63,8 @@
 /* pricing (yearly / monthly switched by site.js: body.show-yearly / body.show-monthly) */
 .hm2 .tprice{background:linear-gradient(180deg,#0B0B0C,#130d09)}
 .hm2 .toggle{display:inline-flex;background:#1a1a1d;border-radius:9px;padding:3px;margin-top:18px}
-.hm2 .toggle button{border:0;background:none;color:var(--dim);font:600 var(--t4) var(--body);padding:7px 14px;border-radius:7px;cursor:pointer}
-.hm2 .toggle button[aria-pressed=true]{background:#2a2a2f;color:var(--ink)}
+.hm2 .toggle button{border:0;background:none;color:#C8C8D0;font:600 var(--t4) var(--body);padding:7px 14px;border-radius:7px;cursor:pointer}
+.hm2 .toggle button[aria-pressed=true]{background:#3A3A42;color:var(--ink)}
 .hm2 .tplans{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
 .hm2 .tplan{background:#151517;border:1px solid var(--line);border-radius:16px;padding:28px}
 .hm2 .tplan.pro{border-color:rgba(255,92,0,.55);box-shadow:0 20px 60px rgba(255,92,0,.08)}
@@ -75,4 +78,5 @@
   .hm2 .tour,.hm2 .extras,.hm2 .tplans,.hm2 .pair{grid-template-columns:1fr}
   .hm2 .tstage{display:none}.hm2 .tsteps .s{min-height:auto;opacity:1;padding:28px 0}.hm2 .tsteps .mimg{display:block;margin-top:18px}
   .hm2 .bleed .copy{max-width:none}
+  html.os-other .hm2 .bleed .ctas .btn.pri{background:transparent;color:var(--ink);border-color:var(--line2)}
 }

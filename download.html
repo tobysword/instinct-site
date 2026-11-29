@@ -3,8 +3,8 @@
 <script>/* Supabase email links (password reset, email confirmation) land on the Site URL; send them to the account page. */
 if ("download.html" !== "account.html" && /(access_token|error_code|error_description)=/.test(location.hash)) location.replace("account.html" + location.hash);</script>
 <title>Download Instinct for Windows</title><meta name="description" content="Download Instinct for Windows 10 and 11. Install without admin rights, turn on the Rocket League Stats API in one click, and see what rank you're playing like in your next game.">
-<link rel="canonical" href="https://tobysword.github.io/instinct-site/download">
-<meta property="og:site_name" content="Instinct"><meta property="og:type" content="website"><meta property="og:title" content="Download Instinct for Windows"><meta property="og:description" content="Download Instinct for Windows 10 and 11. Install without admin rights, turn on the Rocket League Stats API in one click, and see what rank you're playing like in your next game."><meta property="og:url" content="https://tobysword.github.io/instinct-site/download"><meta property="og:image" content="https://tobysword.github.io/instinct-site/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://tobysword.github.io/instinct-site/assets/og.png">
+<link rel="canonical" href="https://instinctrl.pro/download">
+<meta property="og:site_name" content="Instinct"><meta property="og:type" content="website"><meta property="og:title" content="Download Instinct for Windows"><meta property="og:description" content="Download Instinct for Windows 10 and 11. Install without admin rights, turn on the Rocket League Stats API in one click, and see what rank you're playing like in your next game."><meta property="og:url" content="https://instinctrl.pro/download"><meta property="og:image" content="https://instinctrl.pro/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://instinctrl.pro/assets/og.png">
 <link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="assets/mark.svg"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Unbounded.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
@@ -32,16 +32,17 @@ if ("download.html" !== "account.html" && /(access_token|error_code|error_descri
 <span class="kick">Download · version 3.12.0</span>
 <h1>Get Instinct running in two minutes.</h1>
 <p class="lead">Free for Windows 10 and 11 (64-bit). Works with Rocket League on Epic or Steam.</p>
-<div class="note" data-started hidden style="max-width:640px;margin-bottom:20px">Your download should start in a moment. If it doesn't, <a href="https://github.com/tobysword/InstinctRL/releases/latest/download/Instinct-Setup.exe">click here</a>. Then follow the steps below.</div>
+<p class="win-note" data-win-note hidden>Instinct runs on Windows 10/11. Open this page on your PC to install.</p>
+<div class="note" data-started hidden style="max-width:640px;margin-bottom:20px">Your download should start in a moment. If it doesn't, <a href="https://github.com/tobysword/InstinctRL/releases/latest/download/Instinct-Setup.exe">download Instinct-Setup.exe</a>. Then follow the steps below.</div>
 <div class="btns"><a class="btn pri lg" href="https://github.com/tobysword/InstinctRL/releases/latest/download/Instinct-Setup.exe" data-autostart><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download Instinct-Setup.exe</a><a class="btn ghost" href="https://github.com/tobysword/InstinctRL/releases/latest/download/Instinct-portable.zip">Portable .zip</a></div>
+<div class="note warn" style="max-width:720px;margin-top:16px"><strong>"Windows protected your PC"?</strong> The installer isn't code-signed yet, so Windows SmartScreen shows this for new apps. Click <strong>More info</strong>, then <strong>Run anyway</strong>. To check the file first, compare its SHA-256 with <a href="https://github.com/tobysword/InstinctRL/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> (below).</div>
 <p class="fine" style="margin-top:14px">Always the latest release · <a href="https://github.com/tobysword/InstinctRL/releases">All releases</a> · <a href="https://github.com/tobysword/InstinctRL/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
 </div></section>
 
 <section style="padding-top:16px"><div class="wrap dl-box">
 <div class="dl-main"><h2>Install</h2>
 <ol class="ol">
-<li><h3>Run the installer</h3><p>No administrator rights needed: it installs for your Windows user only. It lives in the system tray once it starts.</p>
-<div class="note warn"><strong>"Windows protected your PC"?</strong> The installer isn't code-signed yet, so Windows SmartScreen shows this for new apps. Click <strong>More info</strong>, then <strong>Run anyway</strong>. To check the file first, compare its SHA-256 with <a href="https://github.com/tobysword/InstinctRL/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> (below).</div></li>
+<li><h3>Run the installer</h3><p>No administrator rights needed: it installs for your Windows user only. It lives in the system tray once it starts.</p></li>
 <li><h3>Run the setup check</h3><p>Instinct finds your Rocket League install and turns on the Stats API in one click, backing up the original file first. Then restart Rocket League (it reads the setting only at startup).</p></li>
 <li><h3>Use Borderless or Windowed</h3><p>In Rocket League's video settings, pick <strong>Borderless</strong> or <strong>Windowed</strong>. In exclusive Fullscreen, Windows can't draw anything on top of the game.</p></li>
 <li><h3>Play a match</h3><p>About 75 seconds in, the overlay shows what you're playing like. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> shows or hides it. Between games, open Instinct from the tray.</p></li>
@@ -49,7 +50,7 @@ if ("download.html" !== "account.html" && /(access_token|error_code|error_descri
 <div>
 <div class="card"><h3>What you need</h3><ul class="ticks" style="list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px">
 <li>Windows 10 or 11, 64-bit</li><li>Rocket League on PC (Epic or Steam)</li><li>Borderless or Windowed mode</li><li>A free Instinct account</li></ul></div>
-<div class="card" style="margin-top:18px"><h3>Updates</h3><p>New versions are signed and offered inside the app. Your matches and settings are kept.</p></div>
+<div class="card" style="margin-top:18px"><h3>Updates</h3><p>New versions are offered inside the app. Your matches and settings are kept.</p></div>
 <div class="card" style="margin-top:18px"><h3>Uninstall</h3><p>Windows Settings → Apps → Installed apps → Instinct → Uninstall. Your data stays in <code>%APPDATA%\rl-companion</code> until you delete it.</p></div>
 </div>
 </div></section>

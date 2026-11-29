@@ -3,12 +3,13 @@
 <script>/* Supabase email links (password reset, email confirmation) land on the Site URL; send them to the account page. */
 if ("index.html" !== "account.html" && /(access_token|error_code|error_description)=/.test(location.hash)) location.replace("account.html" + location.hash);</script>
 <title>Instinct · See the rank you're playing like in Rocket League, live</title><meta name="description" content="Instinct reads your Rocket League games live and shows the rank your play looks like, with in-game stat overlays, a Session Tracker, Teams, and a 3D interactive stat map. Free for Windows, with a 7-day Pro trial. Official Stats API only.">
-<link rel="canonical" href="https://tobysword.github.io/instinct-site/">
-<meta property="og:site_name" content="Instinct"><meta property="og:type" content="website"><meta property="og:title" content="Instinct · See the rank you're playing like in Rocket League, live"><meta property="og:description" content="Instinct reads your Rocket League games live and shows the rank your play looks like, with in-game stat overlays, a Session Tracker, Teams, and a 3D interactive stat map. Free for Windows, with a 7-day Pro trial. Official Stats API only."><meta property="og:url" content="https://tobysword.github.io/instinct-site/"><meta property="og:image" content="https://tobysword.github.io/instinct-site/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://tobysword.github.io/instinct-site/assets/og.png">
+<link rel="canonical" href="https://instinctrl.pro/">
+<meta property="og:site_name" content="Instinct"><meta property="og:type" content="website"><meta property="og:title" content="Instinct · See the rank you're playing like in Rocket League, live"><meta property="og:description" content="Instinct reads your Rocket League games live and shows the rank your play looks like, with in-game stat overlays, a Session Tracker, Teams, and a 3D interactive stat map. Free for Windows, with a 7-day Pro trial. Official Stats API only."><meta property="og:url" content="https://instinctrl.pro/"><meta property="og:image" content="https://instinctrl.pro/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://instinctrl.pro/assets/og.png">
 <link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="assets/mark.svg"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Unbounded.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
 
+<link rel="preload" as="image" type="image/webp" imagesrcset="assets/shots/home-scene-800.webp 800w, assets/shots/home-scene-1280.webp 1280w, assets/shots/home-scene.webp 1920w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="assets/tour.css">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -29,11 +30,14 @@ if ("index.html" !== "account.html" && /(access_token|error_code|error_descripti
 </div></header>
 
 <main id="main" class="hm2">
-<div class="bleed" role="img" aria-label="Instinct's overlay over a Rocket League match"><div class="wrap"><div class="copy">
+<div class="bleed"><picture class="bleed-bg">
+ <source type="image/webp" srcset="assets/shots/home-scene-800.webp 800w, assets/shots/home-scene-1280.webp 1280w, assets/shots/home-scene.webp 1920w" sizes="100vw">
+ <img src="assets/shots/home-scene.png" width="1920" height="1080" alt="Instinct's overlay over a Rocket League match" fetchpriority="high">
+</picture><div class="wrap"><div class="copy">
  <span class="label">Rocket League companion for Windows</span>
  <h1 style="margin-top:14px">See the rank you're playing like, live</h1>
  <p style="margin-top:18px">Instinct reads the stats Rocket League shares during every match, and a couple of minutes in it shows you which rank your play looks like.</p>
- <div class="ctas"><a class="btn pri" href="account.html?start=yearly" data-trial-link>Try Pro free for 7 days</a><a class="btn ghost" href="download.html?start">Download the free app</a></div>
+ <div class="ctas"><p class="win-note" data-win-note hidden>Instinct runs on Windows 10/11. Open this page on your PC to install.</p><a class="btn pri" href="account.html?start=yearly" data-trial-link>Try Pro free for 7 days</a><a class="btn ghost" href="download.html?start">Download the free app</a></div>
  <p class="small">You'll add a card to start the trial, but nothing is charged if you cancel during the 7 days.</p>
  <div class="safe"><b>✓</b><span>Instinct only listens to Rocket League's official Stats API, so there's nothing injected into the game and it never presses a key. It works the same on Steam and Epic.</span></div>
 </div></div></div>
@@ -44,37 +48,37 @@ if ("index.html" !== "account.html" && /(access_token|error_code|error_descripti
  <div class="tsteps">
   <div class="s on" data-v="0"><span class="label">During the match <span class="pill free">Free</span></span><h2>Your rank while you play</h2>
    <p>About a minute and a quarter in, the Coach panel shows which rank your game looks like, next to your target and your last ten games. It settles once you've played two minutes.</p>
-   <img class="mimg tshot" src="assets/shots/home-coach.png" width="620" height="412" loading="lazy" alt="The Coach panel in game: this game reads Diamond III, the last ten games Champion III, with the coach shape below"></div>
+   <picture class="mimg"><source type="image/webp" srcset="assets/shots/home-coach.webp"><img class="tshot" src="assets/shots/home-coach.png" width="620" height="412" loading="lazy" alt="The Coach panel in game: this game reads Diamond III, the last ten games Champion III, with the coach shape below"></picture></div>
   <div class="s" data-v="1"><span class="label">In the game and after it <span class="pill free">Free</span></span><h2>See your stats at a glance, in the game and after it</h2>
    <p>The in-game overlay draws your stats against your target rank as you play, and the shot panel tracks every shot you take and how it ended. When the match is over, the post-game card sums up the whole game before you queue again.</p>
-   <img class="mimg tshot" src="assets/shots/home-shot.png" width="400" height="290" loading="lazy" alt="The shot panel in game"></div>
+   <picture class="mimg"><source type="image/webp" srcset="assets/shots/home-shot.webp"><img class="tshot" src="assets/shots/home-shot.png" width="400" height="290" loading="lazy" alt="The shot panel in game"></picture></div>
   <div class="s" data-v="2"><span class="label">Session Tracker <span class="pill pro">Pro</span></span><h2>See your wins, losses, and playstyle across your session</h2>
    <p>For Pro users, Instinct automatically starts a “Session” every time you play, tracking your wins, losses, training time, and playstyle, grouped by games played in a row.</p>
-   <img class="mimg tshot" src="assets/shots/home-sessions.png" width="720" height="656" loading="lazy" alt="The Sessions page"></div>
+   <picture class="mimg"><source type="image/webp" srcset="assets/shots/home-sessions.webp"><img class="tshot" src="assets/shots/home-sessions.png" width="720" height="656" loading="lazy" alt="The Sessions page"></picture></div>
   <div class="s" data-v="3"><span class="label">Teams <span class="pill pro">Pro</span></span><h2>Learn how you play as a Team</h2>
    <p>Create a Team with your friends to see how you play together, with everyone's stats in one place. Each teammate's games are shared with the whole Team, so you can all see what's working and improve faster.</p>
-   <img class="mimg tshot" src="assets/shots/home-team.png" width="720" height="316" loading="lazy" alt="The Team overview"></div>
+   <picture class="mimg"><source type="image/webp" srcset="assets/shots/home-team.webp"><img class="tshot" src="assets/shots/home-team.png" width="720" height="316" loading="lazy" alt="The Team overview"></picture></div>
  </div>
  <div class="tstage" aria-hidden="true">
-  <div class="v on"><img class="tshot" src="assets/shots/home-coach.png" width="620" height="412" alt=""></div>
-  <div class="v"><div class="pair"><img class="tshot" src="assets/shots/home-shot.png" width="400" height="290" loading="lazy" alt=""><img class="tshot" src="assets/shots/home-endsum.png" width="300" height="445" loading="lazy" alt=""></div></div>
-  <div class="v"><img class="tshot" src="assets/shots/home-sessions.png" width="720" height="656" loading="lazy" alt=""></div>
-  <div class="v"><img class="tshot" src="assets/shots/home-team.png" width="720" height="316" loading="lazy" alt=""></div>
+  <div class="v on"><picture><source type="image/webp" srcset="assets/shots/home-coach.webp"><img class="tshot" src="assets/shots/home-coach.png" width="620" height="412" alt=""></picture></div>
+  <div class="v"><div class="pair"><picture><source type="image/webp" srcset="assets/shots/home-shot.webp"><img class="tshot" src="assets/shots/home-shot.png" width="400" height="290" loading="lazy" alt=""></picture><picture><source type="image/webp" srcset="assets/shots/home-endsum.webp"><img class="tshot" src="assets/shots/home-endsum.png" width="300" height="445" loading="lazy" alt=""></picture></div></div>
+  <div class="v"><picture><source type="image/webp" srcset="assets/shots/home-sessions.webp"><img class="tshot" src="assets/shots/home-sessions.png" width="720" height="656" loading="lazy" alt=""></picture></div>
+  <div class="v"><picture><source type="image/webp" srcset="assets/shots/home-team.webp"><img class="tshot" src="assets/shots/home-team.png" width="720" height="316" loading="lazy" alt=""></picture></div>
  </div>
 </div></section>
 
 <section class="tfield"><div class="wrap">
  <span class="label">3D map <span class="pill free">Free</span></span>
  <h2 style="margin-top:12px;max-width:860px">See where you play best on the pitch with a 3D interactive stat map</h2>
- <p style="margin-top:16px;max-width:860px">The 3D map lets you rise above seas of numbers by seeing the most important moments of your games in a 3D interactive map. See where you shot from, where you win 50-50s, how you rotate, and more.</p>
+ <p style="margin-top:16px;max-width:860px">The 3D map lets you rise above seas of numbers by seeing the most important moments of your games in a 3D interactive map. See where you shot from, where you win 50-50s, how you rotated, from your saved replays, and more.</p>
  <div class="try">Try it below. Drag the field to turn it, switch tabs, and click anything beside it to filter.</div>
- <div class="demo"><iframe id="fdemo" src="demo/field.html" title="Interactive 3D map with sample games" loading="lazy"></iframe></div>
+ <div class="demo"><iframe id="fdemo" src="demo/field.html" title="Interactive 3D map with sample games" loading="lazy" fetchpriority="low"></iframe></div>
 </div></section>
 
 <section style="padding-top:72px"><div class="wrap"><div class="extras">
- <div class="tcard"><div class="vis"><img src="assets/shots/home-clips.png" width="420" height="190" loading="lazy" alt="The Clips page"></div>
+ <div class="tcard"><div class="vis"><picture><source type="image/webp" srcset="assets/shots/home-clips.webp"><img src="assets/shots/home-clips.png" width="420" height="190" loading="lazy" alt="The Clips page"></picture></div>
   <div class="txt"><span class="pill pro">Pro</span><h3>Clips</h3><p>Press a hotkey and Instinct keeps the last 15, 30 or 60 seconds of play.</p></div></div>
- <div class="tcard"><div class="vis"><img src="assets/shots/home-custom.png" width="420" height="497" loading="lazy" alt="Overlay settings"></div>
+ <div class="tcard"><div class="vis"><picture><source type="image/webp" srcset="assets/shots/home-custom.webp"><img src="assets/shots/home-custom.png" width="420" height="497" loading="lazy" alt="Overlay settings"></picture></div>
   <div class="txt"><span class="pill pro">Pro</span><h3>Customization</h3><p>Put each overlay panel where you want it and choose which stats your coach shape shows.</p></div></div>
  <div class="tcard"><div class="vis"><div class="sync" aria-hidden="true"><div class="pc"><i style="top:12px"></i><i style="top:24px;right:30px"></i><i style="top:36px;right:20px"></i></div><div class="cl">⇄</div><div class="pc"><i style="top:12px"></i><i style="top:24px;right:30px"></i><i style="top:36px;right:20px"></i></div></div></div>
   <div class="txt"><span class="pill pro">Pro</span><h3>Cloud Sync</h3><p>Sign in on another PC and all of your data is already there.</p></div></div>

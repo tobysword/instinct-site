@@ -10,16 +10,17 @@
 <span class="kick">Download · version {{VERSION}}</span>
 <h1>Get {{PRODUCT_NAME}} running in two minutes.</h1>
 <p class="lead">Free for Windows 10 and 11 (64-bit). Works with Rocket League on Epic or Steam.</p>
-<div class="note" data-started hidden style="max-width:640px;margin-bottom:20px">Your download should start in a moment. If it doesn't, <a href="{{DL_SETUP}}">click here</a>. Then follow the steps below.</div>
+<p class="win-note" data-win-note hidden>Instinct runs on Windows 10/11. Open this page on your PC to install.</p>
+<div class="note" data-started hidden style="max-width:640px;margin-bottom:20px">Your download should start in a moment. If it doesn't, <a href="{{DL_SETUP}}">download Instinct-Setup.exe</a>. Then follow the steps below.</div>
 <div class="btns"><a class="btn pri lg" href="{{DL_SETUP}}" data-autostart><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download Instinct-Setup.exe</a><a class="btn ghost" href="{{DL_PORTABLE}}">Portable .zip</a></div>
+<div class="note warn" style="max-width:720px;margin-top:16px"><strong>"Windows protected your PC"?</strong> The installer isn't code-signed yet, so Windows SmartScreen shows this for new apps. Click <strong>More info</strong>, then <strong>Run anyway</strong>. To check the file first, compare its SHA-256 with <a href="{{DL_SUMS}}">SHA256SUMS.txt</a> (below).</div>
 <p class="fine" style="margin-top:14px">Always the latest release · <a href="{{RELEASES}}">All releases</a> · <a href="{{DL_SUMS}}">SHA256SUMS.txt</a></p>
 </div></section>
 
 <section style="padding-top:16px"><div class="wrap dl-box">
 <div class="dl-main"><h2>Install</h2>
 <ol class="ol">
-<li><h3>Run the installer</h3><p>No administrator rights needed: it installs for your Windows user only. It lives in the system tray once it starts.</p>
-<div class="note warn"><strong>"Windows protected your PC"?</strong> The installer isn't code-signed yet, so Windows SmartScreen shows this for new apps. Click <strong>More info</strong>, then <strong>Run anyway</strong>. To check the file first, compare its SHA-256 with <a href="{{DL_SUMS}}">SHA256SUMS.txt</a> (below).</div></li>
+<li><h3>Run the installer</h3><p>No administrator rights needed: it installs for your Windows user only. It lives in the system tray once it starts.</p></li>
 <li><h3>Run the setup check</h3><p>{{PRODUCT_NAME}} finds your Rocket League install and turns on the Stats API in one click, backing up the original file first. Then restart Rocket League (it reads the setting only at startup).</p></li>
 <li><h3>Use Borderless or Windowed</h3><p>In Rocket League's video settings, pick <strong>Borderless</strong> or <strong>Windowed</strong>. In exclusive Fullscreen, Windows can't draw anything on top of the game.</p></li>
 <li><h3>Play a match</h3><p>About 75 seconds in, the overlay shows what you're playing like. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> shows or hides it. Between games, open {{PRODUCT_NAME}} from the tray.</p></li>
@@ -27,7 +28,7 @@
 <div>
 <div class="card"><h3>What you need</h3><ul class="ticks" style="list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px">
 <li>Windows 10 or 11, 64-bit</li><li>Rocket League on PC (Epic or Steam)</li><li>Borderless or Windowed mode</li><li>A free Instinct account</li></ul></div>
-<div class="card" style="margin-top:18px"><h3>Updates</h3><p>New versions are signed and offered inside the app. Your matches and settings are kept.</p></div>
+<div class="card" style="margin-top:18px"><h3>Updates</h3><p>New versions are offered inside the app. Your matches and settings are kept.</p></div>
 <div class="card" style="margin-top:18px"><h3>Uninstall</h3><p>Windows Settings → Apps → Installed apps → {{PRODUCT_NAME}} → Uninstall. Your data stays in <code>%APPDATA%\rl-companion</code> until you delete it.</p></div>
 </div>
 </div></section>

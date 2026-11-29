@@ -1,7 +1,7 @@
 # Instinct website
 
 Marketing site, downloads and web account for Instinct. Hosted on GitHub Pages from `main` (repo root).
-Live: https://tobysword.github.io/instinct-site/ · Downloads: [InstinctRL releases](https://github.com/tobysword/InstinctRL/releases/latest)
+Live: https://instinctrl.pro/ · Downloads: [InstinctRL releases](https://github.com/tobysword/InstinctRL/releases/latest)
 
 The plan this site follows (audience, free → Pro funnel, channels) is `docs/MARKETING.md` in the app repo.
 
