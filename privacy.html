@@ -5,9 +5,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#0B0B0C">
 <script>/* Supabase email links (password reset, email confirmation) land on the Site URL; send them to the account page. */
 if ("privacy.html" !== "account.html" && /(access_token|error_code|error_description)=/.test(location.hash)) location.replace("account.html" + location.hash);</script>
-<title>Privacy and data · Instinct</title><meta name="description" content="How Instinct handles your data: coaching runs on your PC, no ads, no analytics, no data selling, and other players are not tracked.">
+<title>Privacy and data · Instinct</title><meta name="description" content="How Instinct handles your data: coaching runs on your PC, no ads, no analytics, no data selling, and no profiles of other players.">
 <link rel="canonical" href="https://instinctrl.pro/privacy">
-<meta property="og:site_name" content="Instinct"><meta property="og:type" content="website"><meta property="og:title" content="Privacy and data · Instinct"><meta property="og:description" content="How Instinct handles your data: coaching runs on your PC, no ads, no analytics, no data selling, and other players are not tracked."><meta property="og:url" content="https://instinctrl.pro/privacy"><meta property="og:image" content="https://instinctrl.pro/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://instinctrl.pro/assets/og.png">
+<meta property="og:site_name" content="Instinct"><meta property="og:type" content="website"><meta property="og:title" content="Privacy and data · Instinct"><meta property="og:description" content="How Instinct handles your data: coaching runs on your PC, no ads, no analytics, no data selling, and no profiles of other players."><meta property="og:url" content="https://instinctrl.pro/privacy"><meta property="og:image" content="https://instinctrl.pro/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://instinctrl.pro/assets/og.png">
 <link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="assets/mark.svg"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Unbounded.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
@@ -33,16 +33,16 @@ if ("privacy.html" !== "account.html" && /(access_token|error_code|error_descrip
 <main id="main"><div class="wrap"><div class="prose">
 <span class="kick">Privacy and data</span>
 <h1>Privacy Policy</h1>
-<p class="meta"><strong>Last updated:</strong> November 30, 2026</p>
+<p class="meta"><strong>Last updated:</strong> December 4, 2026</p>
 <p>Instinct ("the app", "we", "us") is a Windows app for Rocket League coaching, made and operated by Toby Sword, an individual developer in Washington State, United States. This policy covers the app, its online services (accounts, cloud sync, teams and feedback) and this website.</p>
 <div class="summary-box" id="summary"><h2>In short</h2>
-<p>Coaching runs on your PC. We keep your account details and, with Instinct Pro, a summary of your own matches. There are no ads, no analytics and no selling of data, and we don't track other players.</p></div>
+<p>Coaching runs on your PC. We keep your account details and, with Instinct Pro, a summary of your own matches. With Instinct Pro, or in a team, the games you save a replay of are stored in the cloud too, including how every player in them moved and their in-game names. There are no ads, no analytics and no selling of data, and we don't build profiles of other players.</p></div>
 <ul class="toc" aria-label="Contents"><li><a href="#s1">1. What stays on your PC</a></li><li><a href="#s2">2. What we collect</a></li><li><a href="#s3">3. Who handles data for us</a></li><li><a href="#s4">4. What we don't do</a></li><li><a href="#s5">5. How long we keep data</a></li><li><a href="#s6">6. Your choices and rights</a></li><li><a href="#s7">7. Children</a></li><li><a href="#s8">8. Security</a></li><li><a href="#s9">9. Changes</a></li><li><a href="#s10">10. Contact</a></li></ul>
 <h2 id="s1">1. What stays on your PC</h2>
 <ul>
 <li>Live match data from Rocket League's local Stats API, including other players' in-game names and stats during the match.</li>
 <li>Your match history, sessions, profile and settings, in <code>%APPDATA%\rl-companion</code>. Each match record keeps that game's scoreboard, including the other players' in-game names.</li>
-<li>Replays you save in Rocket League. The app reads them on your PC and never uploads them. It also keeps how the cars and ball moved, and the goals, shots and saves, for up to 210 of those games. These saved games have no player names, stay on your PC and are never uploaded.</li>
+<li>Replays you save in Rocket League. The app reads them on your PC and never uploads the replay file. It keeps how the cars and ball moved, the goals, shots and saves, and each player's in-game name and team, for up to 210 of those games.</li>
 <li>Clips (Instinct Pro, off by default): clips stay local, are never uploaded, and the buffer is RAM only. A clip is video of the Rocket League window with no sound, saved to <code>Videos\Instinct</code> only when you ask. It can show anything on screen, such as names, chat or other overlays.</li>
 <li>Diagnostics logs, deleted after 14 days.</li>
 </ul>
@@ -54,6 +54,7 @@ if ("privacy.html" !== "account.html" && /(access_token|error_code|error_descrip
 <tr><td>Account: email, password (stored hashed), display name and plan</td><td>When you create an account (required to use the app)</td><td>Supabase</td></tr>
 <tr><td>Cloud sync: a summary of each of your matches (your own result and stats), your play sessions, your target rank per playlist with your platform ID, and weekly totals</td><td>Automatically while you have Instinct Pro and are signed in</td><td>Supabase</td></tr>
 <tr><td>Teams: your display name, totals, recent results, the sessions you played together, and your own match records from the last 60 days, without other players' names or IDs. Your team members can see these</td><td>While you are in a team</td><td>Supabase</td></tr>
+<tr><td>Games in the cloud: for each game you saved a replay of, how every car and the ball moved, the goals, shots and saves, each player's in-game name and team, and the plays the app found for every car. One copy is kept per match, shared by everyone in it who uses Instinct. You, the other Instinct users who played in that match, and their teammates with Instinct Pro can open it</td><td>While you have Instinct Pro, or are in a team</td><td>Supabase</td></tr>
 <tr><td>Feedback: what you write, the app version, a short system summary (Windows version, screen size, game setup) and your email so we can reply. Logs only if you tick the box, with names, paths, IP addresses and tokens removed</td><td>When you send feedback</td><td>Supabase and Airtable</td></tr>
 <tr><td>Film Room challenges: the few seconds of play you challenged (where every car and the ball were, without names or IDs), the reasons you picked, your note, and that game's playlist, map, your target rank and the app version. Used to improve the coaching</td><td>When you challenge a call</td><td>Supabase</td></tr>
 <tr><td>Tester codes: which code you redeemed and when, and redeem attempts (to limit guessing)</td><td>When you redeem a code</td><td>Supabase</td></tr>
@@ -61,7 +62,7 @@ if ("privacy.html" !== "account.html" && /(access_token|error_code|error_descrip
 <tr><td>Crash reports, with names, paths, IP addresses and platform IDs removed</td><td>Only if you turn them on (off by default)</td><td>Sentry</td></tr>
 <tr><td>IP address and basic request details</td><td>Update checks, downloads and website visits</td><td>GitHub</td></tr>
 </tbody></table></div>
-<p>Cloud sync never uploads other players' names, IDs or stats, your teammates' names, replays or clips. A Film Room challenge sends where the cars were in that moment, without names or IDs.</p>
+<p>Cloud sync never uploads replay files, clips, or other players' platform IDs. Games in the cloud (above) hold the in-game names and movement of everyone in the game. A Film Room challenge sends where the cars were in that moment, without names or IDs.</p>
 <h2 id="s3">3. Who handles data for us</h2>
 <ul>
 <li><strong>Supabase:</strong> database, sign-in and account emails.</li>
@@ -78,6 +79,7 @@ if ("privacy.html" !== "account.html" && /(access_token|error_code|error_descrip
 <li>Data on your PC: until you delete it.</li>
 <li>Account and cloud data: until you delete your account or ask us to. Backups may hold deleted data until they expire.</li>
 <li>Match records shared with a team: 60 days.</li>
+<li>Games in the cloud: with Instinct Pro, 180 days or your newest 5,000 games, whichever comes first; otherwise 30 days or your newest 500. A game is deleted when no one who played in it keeps it any more.</li>
 <li>Feedback and attached logs: 30 days.</li>
 <li>Redeem attempts: 30 days.</li>
 <li>Crash reports: up to 90 days.</li>
@@ -86,8 +88,9 @@ if ("privacy.html" !== "account.html" && /(access_token|error_code|error_descrip
 <h2 id="s6">6. Your choices and rights</h2>
 <ul>
 <li><strong>Delete data on your PC:</strong> delete the <code>%APPDATA%\rl-companion</code> folder (Settings › Account &amp; data › Open data folder).</li>
-<li><strong>Delete a match:</strong> from its breakdown on Progress. This also removes it from the cloud.</li>
+<li><strong>Delete a match:</strong> from its breakdown on Progress. This also removes it from the cloud, unless another player in that match keeps it.</li>
 <li><strong>Stop cloud sync:</strong> sign out.</li>
+<li><strong>If you don't use Instinct:</strong> an Instinct user you played with may have stored that game. <a href="contact.html">Contact us</a> with your in-game name and we will remove it from stored games within 30 days.</li>
 <li><strong>Crash reports:</strong> turn them on or off in Settings › Account &amp; data.</li>
 <li><strong>Delete your account and cloud data:</strong> ask us on Discord or through in-app Feedback. We do it within 30 days. Cancel your subscription first, or ask us to cancel it.</li>
 </ul>
@@ -96,7 +99,7 @@ if ("privacy.html" !== "account.html" && /(access_token|error_code|error_descrip
 <h2 id="s7">7. Children</h2>
 <p>Instinct is not for children under 13 (16 in the EEA and UK). If you think a child has given us data, contact us and we will delete it.</p>
 <h2 id="s8">8. Security</h2>
-<p>Data sent to our services is encrypted in transit and at rest, and each account can only read its own data and its teams' data. Data on your PC is protected by your Windows account.</p>
+<p>Data sent to our services is encrypted in transit and at rest, and each account can only read its own data, its teams' data, and the stored games of matches it or its teammates played in. Data on your PC is protected by your Windows account.</p>
 <h2 id="s9">9. Changes</h2>
 <p>When this policy changes, we update this page and the date above. We tell you in the app about important changes.</p>
 <h2 id="s10">10. Contact</h2>
