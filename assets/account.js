@@ -14,6 +14,7 @@
 
   // ---------- session ----------
   let session = null;
+  let resetToken = null;                                     // from a reset email's link; used once, when the new password is saved
   function load() { try { session = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { session = null; } return session; }
   function save(s) {
     session = s && s.access_token ? { access_token: s.access_token, refresh_token: s.refresh_token,
@@ -134,6 +135,10 @@
       }
       if (f.name === 'reset' || f.name === 'change') {
         checkPw(f.password.value, f.confirm.value);
+        if (f.name === 'reset' && resetToken) {
+          save(await req('/auth/v1/verify', { method: 'POST', auth: false, body: { type: 'recovery', token_hash: resetToken } }));
+          resetToken = null;
+        }
         await req('/auth/v1/user', { method: 'PUT', body: { password: f.password.value } });
         f.reset(); if (f.name === 'change') f.closest('details').open = false;
         return openAccount('Password saved. Use it to sign in here and in the app.', 'ok');
@@ -160,10 +165,13 @@
 
   // ---------- start ----------
   // Email links (reset, confirm) arrive as #access_token=…&type=recovery|signup, or #error_code=… when expired / used.
+  // Reset emails link here with #token_hash=…&type=recovery. It is only spent on save, so an email app opening the link doesn't use it up.
   const h = new URLSearchParams(location.hash.slice(1));
   if (location.hash) history.replaceState(null, '', location.pathname + location.search);
   if (h.get('error_code') || h.get('error')) {
     show('forgot', /expired|invalid/i.test(h.get('error_description') || h.get('error_code') || '') ? 'That link has expired or was already used (some email apps open links early). Enter your email for a new one.' : friendly(h.get('error_description')));
+  } else if (h.get('token_hash') && h.get('type') === 'recovery') {
+    resetToken = h.get('token_hash'); show('reset');
   } else if (h.get('access_token')) {
     save({ access_token: h.get('access_token'), refresh_token: h.get('refresh_token'), expires_in: h.get('expires_in') });
     if (h.get('type') === 'recovery') show('reset');
